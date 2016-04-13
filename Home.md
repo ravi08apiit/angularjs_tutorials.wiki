@@ -1,4 +1,4 @@
-# Welcome to Angularjs Exampltes
+# Welcome to Angularjs Exercise
 
 ## Our First exammple
 
